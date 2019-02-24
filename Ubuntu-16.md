@@ -11,8 +11,8 @@ im-config -n fcitx
 ```bash
 sudo vi /etc/rc.local
 ```
+exit 0 の前の行に追加
 ```
-# exit 0 の前の行に追加
 swapoff -a
 ```
 ## 閉じるボタンを右に表示
