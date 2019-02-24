@@ -64,6 +64,17 @@ sudo apt install -y ubuntu-restricted-extras
 gsettings set org.gnome.nautilus.preferences executable-text-activation ask
 ```
 
+## Firefox 二重起動
+* Firefox を終了しておく
+```bash
+firefox -P
+```
+* create
+* デスクトップにショートカットを作成する
+* ショートカットを右クリック -> プロパティ
+* 「コマンド」に「firefox -P secondary」と記述
+* アイコンを変更する
+
 ## デュアルブートにおける Windows の時間ずれ調整
 ### Windows 側
 管理者権限でコマンドプロンプトを開く
