@@ -1,7 +1,7 @@
 ## GNOME
 ```bash
 sudo apt update
-sudo apt upgrade
+sudo apt upgrade -y
 sudo apt install -y gnome-session-flashback
 sudo reboot
 sudo apt install $(check-language-support)
