@@ -42,8 +42,8 @@ mkdir recently-used.xbel
 ```bash
 sudo vi /etc/fstab
 ```
+最後の行に追加
 ```
-# 最後の行に追加
 LABEL=DATA /mnt/DATA auto nosuid,nodev,nofail,x-gvfs-show 0 0
 ```
 
